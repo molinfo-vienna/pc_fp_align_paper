@@ -1,4 +1,7 @@
-# Exclusion Zone in Alignment-Performance Space for Featurization Strategies
+# Relating Model Performance to Embedding Distributions in Molecular Machine Learning
+
+Archive code from the original repository (https://github.com/MatthiasWel/pc_fp_align) to preserve a snapshot of the corresponding publication.
+
 
 # Installation
 
